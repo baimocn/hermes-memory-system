@@ -4,7 +4,7 @@
     "pr": ""
   },
   "env": {
-    "ANTHROPIC_AUTH_TOKEN": "YOUR_TOKEN_HERE",
+    "ANTHROPIC_AUTH_TOKEN": "REPLACE_WITH_YOUR_TOKEN",
     "ANTHROPIC_BASE_URL": "https://opencode.ai/zen/go",
     "ANTHROPIC_DEFAULT_FABLE_MODEL": "deepseek-v4-flash[1M]",
     "ANTHROPIC_DEFAULT_FABLE_MODEL_NAME": "deepseek-v4-flash",
